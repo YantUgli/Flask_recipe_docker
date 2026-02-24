@@ -1,0 +1,3 @@
+user = {}
+recipes = []
+token = {}

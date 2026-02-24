@@ -1,0 +1,59 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# virtual env (lokal doang)
+.venv/
+venv/
+env/
+ENV/
+pipenv/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Docker
+# =====================
+*.log
+docker-compose.override.yml
+
+# =====================
+# Environment variable (penting)
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# Database / runtime files
+# =====================
+*.db
+*.sqlite3
+instance/
+data/*.db
+data/*.sqlite3
+
+# =====================
+# Misc
+# =====================
+*.swp
+*.swo
